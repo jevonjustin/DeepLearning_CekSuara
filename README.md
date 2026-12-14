@@ -36,7 +36,7 @@ python app/app.py
 ```
 
 Buka http://127.0.0.1:7860 (hanya localhost). Bobot dan model card ada di
-[jevonjustin/cek-suara-aasist-b0](https://huggingface.co/jevonjustin/cek-suara-aasist-b0).
+[jevonjustin/DeepLearning_CekSuara](https://huggingface.co/jevonjustin/DeepLearning_CekSuara).
 
 ## Hasil
 

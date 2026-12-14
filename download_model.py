@@ -9,7 +9,7 @@ from pathlib import Path
 
 from huggingface_hub import hf_hub_download
 
-REPO_ID = "jevonjustin/cek-suara-aasist-b0"
+REPO_ID = "jevonjustin/DeepLearning_CekSuara"
 APP_DIR = Path(__file__).resolve().parent / "app"
 MODEL_DIR = APP_DIR / "model"
 # (nama di repo HF, nama di app/model/, SHA-256)
