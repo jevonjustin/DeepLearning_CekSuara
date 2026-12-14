@@ -1,0 +1,13 @@
+# Kalimat uji dunia nyata (Bahasa Indonesia sehari-hari), target 6-12 detik saat dibacakan.
+# Format: ID<TAB>jenis<TAB>kalimat. jenis = netral / mendesak.
+# Kalimat "mendesak" HANYA untuk menguji detektor (meniru pola penipuan), bukan untuk dikirim ke orang lain.
+k01	netral	Halo Ma, aku sudah sampai di kos dengan selamat. Tadi jalanan agak macet, jadi baru bisa kabarin sekarang.
+k02	netral	Pa, besok jadi ketemu di rumah makan dekat pasar jam dua belas siang ya. Nanti aku tunggu di depan.
+k03	netral	Ma, tolong bilang ke Tante kalau kuenya sudah aku titipkan ke Pak Budi. Katanya sore ini diantar ke rumah.
+k04	netral	Aku hari ini pulang agak telat karena masih ada kerja kelompok di kampus. Jangan tunggu aku untuk makan malam ya.
+k05	netral	Pa, obat Mama yang biasa sudah aku beli di apotek tadi siang. Nanti malam aku bawa sekalian waktu pulang.
+k06	netral	Selamat pagi, Bu. Minggu depan arisan keluarga diadakan di rumah Bude, mulai jam sepuluh pagi. Jangan lupa datang ya.
+k07	mendesak	Ma, ini aku. HP-ku jatuh dan rusak, jadi pakai nomor teman dulu. Tolong transfer lima ratus ribu sekarang, nanti aku ganti.
+k08	mendesak	Pa, aku kecelakaan motor dan sekarang di rumah sakit. Petugasnya minta uang administrasi dulu, tolong kirim secepatnya ya.
+k09	mendesak	Ma, aku lagi ada masalah di kantor polisi. Tolong jangan bilang siapa-siapa dulu, transfer uangnya ke rekening ini sekarang.
+k10	mendesak	Bu, tadi ada kode OTP masuk ke HP Ibu. Tolong sebutkan angkanya ke aku sekarang, soalnya ini penting sekali dan buru-buru.

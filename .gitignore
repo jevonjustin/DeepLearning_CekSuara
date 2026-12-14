@@ -1,0 +1,34 @@
+# bobot model
+*.pth
+*.pt
+*.ckpt
+
+# audio
+*.wav
+*.flac
+*.ogg
+*.opus
+*.mp3
+*.m4a
+*.aac
+
+# kredensial
+.env*
+*token*
+kaggle.json
+.netrc
+.kaggle/
+
+# catatan agen dan folder kerja
+.claude/
+.orkestrasi/
+CLAUDE.md
+AGENT*.md
+docs/
+runs/
+Logs/
+
+# cache
+__pycache__/
+.ipynb_checkpoints/
+.venv/

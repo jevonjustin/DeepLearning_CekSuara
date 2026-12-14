@@ -1,0 +1,98 @@
+{
+  "keterangan": "Batas tingkat aplikasi, dihitung HANYA dari skor dev B0 (bukan eval). Dibekukan; jangan diubah berdasarkan hasil eval.",
+  "t_low": 3.171777345,
+  "t_low_definisi": "persentil ke-5 skor dev bona fide (np.percentile, linear)",
+  "threshold_eer": 4.3671875,
+  "threshold_eer_sumber": "runs/asvspoof5-aasist-baseline_v3/recomputed_threshold_v2.json",
+  "aturan": "skor < t_low -> curiga; t_low <= skor <= threshold_eer -> ragu; skor > threshold_eer -> aman",
+  "riwayat_revisi": [
+    {
+      "revisi": 1,
+      "sha256_levels_json": "847252b53fec86273f4fd917a515d60397f6568cc3f97af3ddc7204453167b44",
+      "aturan": "skor < t_low -> curiga; t_low <= skor < threshold_eer -> ragu; skor >= threshold_eer -> aman"
+    },
+    {
+      "revisi": 2,
+      "sha256_levels_json": "lihat docs/uji-kecocokan-app.md (hash file ini tidak bisa ditulis di dalam dirinya sendiri)",
+      "aturan": "skor < t_low -> curiga; t_low <= skor <= threshold_eer -> ragu; skor > threshold_eer -> aman",
+      "alasan": "Batas 'aman' disamakan dengan aturan keputusan resmi di recomputed_threshold_v2.json ('bona fide jika score > threshold'). Perbaikan konsistensi, bukan penyetelan dari eval. t_low dan threshold_eer tidak berubah; hanya 4 file dev berskor tepat 4,3671875 yang pindah."
+    }
+  ],
+  "sumber_skor": "runs/asvspoof5-aasist-baseline_v3/runs/B0_aasist_baseline/final/scores_dev.csv",
+  "kolom_skor": "score (logit bona fide; label bona fide = 1, spoof = 0)",
+  "n_dev": 10000,
+  "n_dev_bona": 5000,
+  "n_dev_spoof": 5000,
+  "per_tingkat_dev": {
+    "aman": {
+      "n": 4998,
+      "n_bona": 4135,
+      "n_spoof": 863,
+      "persen_dari_semua": 49.98,
+      "proporsi_bona_dalam_tingkat": 0.8273,
+      "proporsi_spoof_dalam_tingkat": 0.1727,
+      "persen_bona_yang_masuk_sini": 82.7,
+      "persen_spoof_yang_masuk_sini": 17.26
+    },
+    "ragu": {
+      "n": 941,
+      "n_bona": 615,
+      "n_spoof": 326,
+      "persen_dari_semua": 9.41,
+      "proporsi_bona_dalam_tingkat": 0.6536,
+      "proporsi_spoof_dalam_tingkat": 0.3464,
+      "persen_bona_yang_masuk_sini": 12.3,
+      "persen_spoof_yang_masuk_sini": 6.52
+    },
+    "curiga": {
+      "n": 4061,
+      "n_bona": 250,
+      "n_spoof": 3811,
+      "persen_dari_semua": 40.61,
+      "proporsi_bona_dalam_tingkat": 0.0616,
+      "proporsi_spoof_dalam_tingkat": 0.9384,
+      "persen_bona_yang_masuk_sini": 5.0,
+      "persen_spoof_yang_masuk_sini": 76.22
+    }
+  },
+  "rejected_definition": {
+    "aturan": "skor < t_low -> curiga; t_low <= skor <= t_high -> ragu; skor > t_high -> aman",
+    "t_low": 3.171777345,
+    "t_high": 10.953906250000003,
+    "t_high_definisi": "persentil ke-95 skor dev spoof (np.percentile, linear)",
+    "alasan_ditolak": "Di dev, persentil ke-95 skor spoof (10,95) hampir sama dengan persentil ke-95 skor bona fide (11,02), sehingga tingkat 'aman' berisi ~50,7% bona fide / 49,3% spoof: tidak memisahkan kelas. Threshold dev-EER sudah menjadi titik keputusan utama di report, jadi dipakai sebagai batas 'aman'.",
+    "per_tingkat_dev": {
+      "aman": {
+        "n": 507,
+        "n_bona": 257,
+        "n_spoof": 250,
+        "persen_dari_semua": 5.07,
+        "proporsi_bona_dalam_tingkat": 0.5069,
+        "proporsi_spoof_dalam_tingkat": 0.4931,
+        "persen_bona_yang_masuk_sini": 5.14,
+        "persen_spoof_yang_masuk_sini": 5.0
+      },
+      "ragu": {
+        "n": 5432,
+        "n_bona": 4493,
+        "n_spoof": 939,
+        "persen_dari_semua": 54.32,
+        "proporsi_bona_dalam_tingkat": 0.8271,
+        "proporsi_spoof_dalam_tingkat": 0.1729,
+        "persen_bona_yang_masuk_sini": 89.86,
+        "persen_spoof_yang_masuk_sini": 18.78
+      },
+      "curiga": {
+        "n": 4061,
+        "n_bona": 250,
+        "n_spoof": 3811,
+        "persen_dari_semua": 40.61,
+        "proporsi_bona_dalam_tingkat": 0.0616,
+        "proporsi_spoof_dalam_tingkat": 0.9384,
+        "persen_bona_yang_masuk_sini": 5.0,
+        "persen_spoof_yang_masuk_sini": 76.22
+      }
+    }
+  },
+  "script": "scripts/compute_levels.py"
+}

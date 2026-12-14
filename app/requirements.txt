@@ -1,0 +1,10 @@
+# Versi yang terpasang dan teruji di laptop pengembang (Windows 11, Python 3.12.4, CPU).
+# torch/torchaudio versi CPU: pip install torch==2.4.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.4.1
+torchaudio==2.4.1
+gradio==6.32.0
+numpy==2.4.6
+soundfile==0.14.0
+matplotlib==3.10.9
+# Opsional (bukan pip): ffmpeg di PATH, hanya dibutuhkan untuk file .m4a/.aac.
+# Teruji dengan ffmpeg 9.0 (gyan.dev full build).
